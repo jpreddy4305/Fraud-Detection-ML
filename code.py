@@ -1,7 +1,7 @@
 import pandas as pd
 
 df = pd.read_csv("creditcard.csv")
-"""
+
 print(df.head())
 
 print(df.shape)
@@ -10,7 +10,7 @@ print(df.describe())
 
 print(df.isnull().sum())
 print(df['Class'].value_counts())
-"""
+
 
 # Separate classes
 fraud = df[df['Class'] == 1]
